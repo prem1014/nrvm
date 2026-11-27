@@ -16,7 +16,7 @@ const Timeline = () => {
           <div className="absolute left-8 top-0 hidden h-full w-1 rounded bg-teal-200 lg:block" />
 
           <div className="space-y-12">
-            {schoolData.timeLine.map((item, index) => {
+            {schoolData.timeLine.map((item) => {
               const Icon = item.icon;
 
               return (
