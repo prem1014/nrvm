@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
+import logo from '../../assets/logo.png';
 
 const Logo = (props: any) => {
   const { customStyle } = props;
   return (
     <Link to="/" className="flex items-center gap-3">
       <img
-        src="/logo.png"
+        src={logo}
         alt="Nandu Ray Vidya Mandir"
         className="h-12 w-12 rounded-full"
       />
